@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>David Ayaaba Anyagbilla — Computer Science Student</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <div class="nav-logo"><span class="dot"></span>david.anyagbilla<span style="color:var(--ink-soft)">()</span></div>
+    <nav class="nav-links">
+      <a href="#about">about</a>
+      <a href="#education">education</a>
+      <a href="#skills">skills</a>
+      <a href="#experience">experience</a>
+      <a href="#contact">contact</a>
+    </nav>
+    <a class="nav-cta" href="#contact">say_hello()</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="nav-mobile" id="navMobile">
+    <a href="#about">about</a>
+    <a href="#education">education</a>
+    <a href="#skills">skills</a>
+    <a href="#experience">experience</a>
+    <a href="#contact">contact</a>
+  </nav>
+</header>
+
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow"><span class="blink"></span>AVAILABLE FOR INTERNSHIPS · ZEBILLA, AND BEYOND GHANA</div>
+      <h1>David Ayaaba<span class="accent">Anyagbilla</span></h1>
+      <div class="hero-role"> Computer Science Student — Ghana Communication Technology University, 2025–2028</div>
+      <p class="hero-desc">Building a foundation in IT principles through coursework and hands-on internship experience — currently sharpening skills in programming, databases, and web development, with sights set on a career solving real problems with code.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary">→ Get in touch</a>
+        <a href="#education" class="btn btn-ghost">View background</a>
+      </div>
+    </div>
+    <div class="terminal">
+      <div class="term-bar">
+        <span class="term-dot" style="background:#ec6a5e"></span>
+        <span class="term-dot" style="background:#f4bf4f"></span>
+        <span class="term-dot" style="background:#61c454"></span>
+        <span>profile.py</span>
+      </div>
+      <div class="term-body">
+        <div><span class="ln">1</span><span class="key">class</span> Student:</div>
+        <div><span class="ln">2</span>&nbsp;&nbsp;<span class="key">def</span> __init__(self):</div>
+        <div><span class="ln">3</span>&nbsp;&nbsp;&nbsp;&nbsp;self.name = <span class="str">"David A. Anyagbilla"</span></div>
+        <div><span class="ln">4</span>&nbsp;&nbsp;&nbsp;&nbsp;self.school = <span class="str">"GCTU"</span></div>
+        <div><span class="ln">5</span>&nbsp;&nbsp;&nbsp;&nbsp;self.major = <span class="str">"Computer Science"</span></div>
+        <div><span class="ln">6</span>&nbsp;&nbsp;&nbsp;&nbsp;self.stack = [<span class="str">"C++"</span>, <span class="str">"Python"</span>, <span class="str">"SQL"</span>]</div>
+        <div><span class="ln">7</span>&nbsp;&nbsp;&nbsp;&nbsp;self.location = <span class="str">"Zebilla, Upper East"</span></div>
+        <div>&nbsp;</div>
+        <div><span class="ln">8</span><span class="com"># run it</span></div>
+        <div><span class="ln">9</span>David = Student()</div>
+        <div><span class="ln">10</span>print(David.intro())</div>
+        <div style="margin-top:10px; color:#9fd9a8;">&gt; "Seeking to leverage analytical and<br>&nbsp;&nbsp;technical skills in a professional setting."<span class="cursor"></span></div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue"><span>scroll</span><span class="line"></span></div>
+</section>
+
+<section class="about section-pad" id="about">
+  <div class="wrap about-grid">
+    <div class="portrait-wrap reveal">
+      <div class="portrait-frame">
+        <img src="portrait.jpg" alt="David Ayaaba Anyagbilla" id="portrait-img" />
+      </div>
+      <div class="portrait-tag">based in Zebilla, Upper East Region</div>
+    </div>
+    <div class="about-copy reveal">
+      <div class="section-tag">Profile</div>
+      <h2 style="margin-bottom:20px;">A builder at the start of my journey</h2>
+      <p>David is a computer science student with a strong foundation in IT principles, gained through academic study and hands-on internship experience. I'm drawn to the logic of programming and the discipline of databases just as much as the craft of good design.</p>
+      <p>I'm currently looking to leverage my analytical and technical skills in a professional setting — bringing curiosity, reliability, and a fast learning curve to every team I joins.</p>
+      <div class="quick-facts">
+        <div class="quick-fact"><div class="label">Currently</div><div class="value">BSc Computer Science, GCTU</div></div>
+        <div class="quick-fact"><div class="label">Graduating</div><div class="value">2028</div></div>
+        <div class="quick-fact"><div class="label">Based in</div><div class="value">Zebilla, Upper East Region</div></div>
+        <div class="quick-fact"><div class="label">Languages</div><div class="value">English + local dialects</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="edu section-pad" id="education">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="section-tag">Education</div>
+      <h2>A clear academic path</h2>
+      <p>From general prefect to undergraduate — three stages that built the discipline behind the degree.</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item current reveal">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-top">
+            <h3>Ghana Communication Technology University</h3>
+            <span class="tl-period">2025 — 2028</span>
+          </div>
+          <div class="degree">Bachelor of Science in Computer Science</div>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-top">
+            <h3>MIM Senior High School</h3>
+            <span class="tl-period">Senior High</span>
+          </div>
+          <div class="degree">Senior High School Certificate</div>
+          <div class="position">Positions: <span>CASA Protocol Officer · Assistant Bible Studies Coordinator</span></div>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-top">
+            <h3>St. Charles Lwanga's JHS</h3>
+            <span class="tl-period">Junior High</span>
+          </div>
+          <div class="degree">Junior High School Certificate</div>
+          <div class="position">Position: <span>General Prefect</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="skills section-pad" id="skills">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="section-tag">Computer Skills</div>
+      <h2>The toolkit so far</h2>
+      <p>A mix of core programming, data, web fundamentals, and the soft skills that make them useful on a team.</p>
+    </div>
+    <div class="skill-grid">
+      <div class="skill-card reveal">
+        <div class="skill-icon">&lt;/&gt;</div>
+        <h4>Programming</h4>
+        <div class="tag-row"><span class="tag">C++</span><span class="tag">Python</span></div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon">DB</div>
+        <h4>Database</h4>
+        <div class="tag-row"><span class="tag">SQL</span><span class="tag">MySQL</span></div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon">WWW</div>
+        <h4>Web Development</h4>
+        <div class="tag-row"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon">NET</div>
+        <h4>Networking &amp; OS</h4>
+        <div class="tag-row"><span class="tag">Networking Fundamentals</span><span class="tag">OS Fundamentals</span></div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon">DSGN</div>
+        <h4>Graphics Design</h4>
+        <div class="tag-row"><span class="tag">Adobe Creative Suite</span></div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon">SOFT</div>
+        <h4>Soft Skills</h4>
+        <ul class="soft-list">
+          <li>Communication</li>
+          <li>Critical Thinking</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="exp section-pad" id="experience">
+  <div class="wrap exp-grid">
+    <div>
+      <div class="section-head reveal" style="margin-bottom:32px;">
+        <div class="section-tag">Experience</div>
+        <h2>On the job</h2>
+      </div>
+      <div class="exp-card reveal">
+        <div class="role-row">
+          <div class="icon-badge">⌁</div>
+          <div>
+            <h3>IT Support Intern</h3>
+            <div class="org">National Health Insurance Office</div>
+          </div>
+        </div>
+        <p>Assisted with IT support and data entry tasks, and gained hands-on exposure to organizational health information systems — a first look at how technology runs in a real institutional setting.</p>
+      </div>
+      <div class="lang-note">🌐 &nbsp;Fluent in English and multiple local dialects.</div>
+    </div>
+    <div class="reveal">
+      <div class="section-head" style="margin-bottom:32px;">
+        <div class="section-tag">Certificates &amp; Positions</div>
+        <h2 style="font-size:1.6rem;">Recognition along the way</h2>
+      </div>
+      <ul class="cert-list">
+        <li><span class="check">✓</span><div><strong>CASA Protocol Officer</strong> — MIM SHS</div></li>
+        <li><span class="check">✓</span><div><strong>Assistant Bible Studies Coordinator</strong> — MIM SHS</div></li>
+        <li><span class="check">✓</span><div><strong>SHS School Certificate</strong> — MIM SHS</div></li>
+        <li><span class="check">✓</span><div><strong>JHS Certificate</strong> — St. Charles Lwanga's JHS</div></li>
+        <li><span class="check">✓</span><div><strong>General Prefect</strong> — St. Charles Lwanga's JHS</div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="contact section-pad" id="contact">
+  <div class="wrap contact-inner">
+    <div class="section-tag">Get in touch</div>
+    <h2>Let's build something.</h2>
+    <p class="lead">Open to internships, entry-level roles, and conversations about technology, design, or where the two meet.</p>
+    <div class="contact-cards">
+      <a class="contact-card" href="tel:0256795545">
+        <div class="label">Phone</div>
+        <div class="value">0256 795 545</div>
+      </a>
+      <a class="contact-card" href="mailto:davidanyagbilla188@gmail.com">
+        <div class="label">Email</div>
+        <div class="value">davidanyagbilla188@gmail.com</div>
+      </a>
+      <div class="contact-card">
+        <div class="label">Location</div>
+        <div class="value">Zebilla, Upper East Region, Ghana</div>
+      </div>
+    </div>
+    <a href="mailto:davidanyagbilla188@gmail.com" class="btn btn-primary">→ Send David an email</a>
+  </div>
+  <footer>
+    <span>© 2026 David Ayaaba Anyagbilla</span>
+    <span>built with care, one commit at a time</span>
+  </footer>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
